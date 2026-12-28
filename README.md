@@ -6,11 +6,11 @@
 
 ## Group Members
 
-1. Nibonsit Berhanu:
-2. Selamawit Wendmu:
-3. Shiferaw Belew:
-4. Tigist Birhan:
-5. Yanet Bekele:
+1. Nibonsit Berhanu CEP0177/18:
+2. Selamawit Wendmu CEP0140/18:
+3. Shiferaw Belew CEP0142/18:
+4. Tigist Birhan CEP0157/18:
+5. Yanet Bekele CEP0163/18:
 
 ## Objective
 
