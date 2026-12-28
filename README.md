@@ -17,3 +17,5 @@
 To understand Git and GitHub, create repositories,
 commit changes, work with branches, and collaborate
 using pull requests.
+# ISEC-Lab2-Group-Project
+Introduction to Git and GitHub
